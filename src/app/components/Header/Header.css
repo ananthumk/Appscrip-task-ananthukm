@@ -1,0 +1,101 @@
+.header-section{
+     padding: 20px 80px;
+     border-bottom: 1px solid #E5E5E5;
+     background-color: white;
+     display: flex;
+     flex-direction: column;
+     gap: 20px;
+}
+
+.header-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.logo-icon{
+    width: 26px;
+    height: 26px;
+}
+
+.icons{
+    width: 18px;
+    height: 18px;
+}
+
+.header-logo-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logos-section{
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.eng-lg{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.lang-selection{
+    display: flex;
+    align-items: center;
+    gap:2px;
+}
+
+.taglist-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.lists{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.list-item{
+    list-style-type: none;
+    font-weight: bold;
+}
+
+.menu-icon{
+    width: 15px;
+    height: 15px;
+}
+
+@media screen and (max-width: 576px) {
+    .header-section{
+        padding: 7px;
+    }
+    .taglist-section{
+        display: none;
+    }
+    .profile-icon, .lang-selection{
+        display: none;
+    }
+    .logo-icon{
+        width: 17px;
+        height: 17px;
+    }
+    .logo{
+        width: 50px;
+        height: 20px;
+    }
+    .icons{
+        width: 17px;
+        height: 17px;
+    }
+}
+
+@media screen and (min-width: 576px) {
+    .menu-icon{
+        display: none;
+    }
+}

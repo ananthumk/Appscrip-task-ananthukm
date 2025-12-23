@@ -1,0 +1,171 @@
+.dashboard-section{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 40px 50px;
+}
+
+.dashboard-description-container{
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 800px;
+    gap: 8px
+}
+
+.heading{
+    font-size: 42px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.description{
+    font-size: 16px;
+    width: 600px;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    line-height: 28px;
+    color: #252020;
+}
+
+.dashboard-task-bar-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-top: 1px solid #E5E5E5;
+    border-bottom: 1px solid #E5E5E5;
+}
+
+.section-1-taskbar{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.items-count{
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.left-arrow{
+    width: 10px;
+    height: 10px;
+}
+
+.filter-text{
+    font-size: 12px;
+    color: #888792;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.dashbaord-main-content-section{
+    display: flex;
+    gap: 10px;
+}
+
+.product-section{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.sort-container{
+    position: relative;
+}
+
+.sort-selection-container-bar{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 5px 10px;
+    user-select: none;
+}
+
+.sort-selection-container-bar:hover{
+    background-color: #f5f5f5;
+    border-radius: 4px;
+}
+
+.filter-heading{
+    font-size: 13px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.arrow-down-d{
+    width: 12px;
+    height: 12px;
+}
+
+.sort-selection-section{
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 5px;
+    width: 220px;
+    padding: 8px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 10;
+}
+
+.sort-paragraph{
+    font-size: 13px;
+    text-align: right;
+    text-transform: uppercase;
+    padding: 10px 12px;
+    color: #252020;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.home-para{
+    font-size: 9px;
+    font-weight: 500;
+    color: #888792;
+    text-transform: uppercase;
+}
+
+.active{
+    color: #252020;
+    font-weight: 600;
+}
+
+@media screen and (min-width: 576px) {
+    .home-para{
+        display: none;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .dashboard-section{
+        padding: 7px 15px;
+        width: 100%;
+        gap: 8px;
+    }
+    .dashboard-description-container{
+        width: 100%;
+        gap:5px;
+    }
+    .heading{
+        font-size: 20px;
+        width: 100%;
+    }
+    .description{
+        font-size: 15px;
+        width: 100%;
+    }
+    .section-1-taskbar{
+        gap:10px;
+    }
+    .product-section{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

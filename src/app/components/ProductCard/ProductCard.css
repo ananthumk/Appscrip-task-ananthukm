@@ -1,0 +1,64 @@
+.product-card {
+  width: 280px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 7px;
+  height: 400px;
+}
+
+.image-container {
+  position: relative;
+  width: 260px;
+  height: 340px;
+  overflow: hidden;
+}
+
+.product-image {
+  object-fit: cover;
+}
+
+.product-title {
+  font-size: 13px;
+  margin-top: 14px;
+  font-weight: 700;
+  color: #252020;
+}
+
+.signin-text {
+  color: #888792;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.fav-icon {
+  color: #888792;
+}
+
+@media screen and (max-width: 576px) {
+  .product-card{
+    width: 150px;
+    flex: 1;
+    height: 250px;
+    gap: 3px;
+  }
+  .product-image{
+    width: 100px !important;
+    height: 210px;
+    padding: auto;
+   align-self: center;
+  }
+  .product-title{
+    font-size: 12px;
+    margin-top: 3px;
+  }
+  .signin-text{
+    font-size: 10px;
+    margin-top: 0;
+  }
+  .fav-icon{
+    width: 15px;
+    height: 15px;
+  }
+}
