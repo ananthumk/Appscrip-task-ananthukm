@@ -1,16 +1,15 @@
 .product-card {
-  width: 280px;
+  width: auto;
   position: relative;
   display: flex;
   flex-direction: column;
   gap: 3px;
-  padding: 7px;
   height: 400px;
 }
 
 .image-container {
   position: relative;
-  width: 260px;
+  width: 160px;
   height: 340px;
   overflow: hidden;
 }
@@ -38,13 +37,13 @@
 
 @media screen and (max-width: 576px) {
   .product-card{
-    width: 150px;
+    width: 160 !important;
     flex: 1;
-    height: 250px;
-    gap: 3px;
+    height: 350px;
+    gap: 5px;
   }
   .product-image{
-    width: 100px !important;
+    width: 180px !important;
     height: 210px;
     padding: auto;
    align-self: center;

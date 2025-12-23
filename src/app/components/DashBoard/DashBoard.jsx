@@ -7,6 +7,7 @@ import axios from 'axios'
 import Sidebar from '../Sidebar/Sidebar'
 import ProductCard from '../ProductCard/ProductCard'
 import arrowDown from '../../assets/header/arrow-left.png'
+import tick from '../../assets/dashboard/Tick.png'
 
 const DashBoard = () => {
     const [products, setProducts] = useState([])
@@ -57,6 +58,7 @@ const DashBoard = () => {
        <div className='home-para'>
         <h2 className=''>HOME  |  <span className='active'>SHOP</span></h2>
        </div>
+       
        <div className='dashboard-description-container'>
            <h1 className='heading'>DISCOVER OUR PRODUCTS</h1>
            <p className='description'>Lorem ipsum dolor sit amet consectetur. Amet est posuere rhoncus scelerisque. Dolor integer scelerisque nibh amet mi ut elementum dolor.</p>
@@ -71,7 +73,12 @@ const DashBoard = () => {
              <p onClick={handleFilterToggle} className='filter-text'>{`${showFilter ? 'HIDE' : 'SHOW'} FILTER`}</p>
            </div>
         </div>
-           
+
+        <h3 className='mobile-filter-text'>
+          FILTER
+        </h3>
+         
+
         <div className='sort-container'>
            <div className='sort-selection-container-bar' onClick={handleSortToggle}>
               <h3 className='filter-heading'>{selectedSort}</h3>
@@ -88,13 +95,25 @@ const DashBoard = () => {
            {showSort && (
            <div className='sort-selection-section'>
              {sortOptions.map((option, index) => (
-               <p 
+              <>
+               {selectedSort === option ? 
+              <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+                {selectedSort === option && 
+                <Image src={tick} alt='tick' className='tick-image' />}
+                <p 
+                 key={index}
+                 className={`${selectedSort === option && 'active-sort-paragraph'} sort-paragraph`}
+                 onClick={() => handleSortSelect(option)}
+               >
+                 {option}
+               </p></div> : <p 
                  key={index}
                  className={`sort-paragraph`}
                  onClick={() => handleSortSelect(option)}
                >
                  {option}
-               </p>
+               </p>}
+               </>
              ))}
            </div>
            )}

@@ -1,10 +1,11 @@
 .header-section{
-     padding: 20px 80px;
+     padding: 20 80px;
      border-bottom: 1px solid #E5E5E5;
      background-color: white;
      display: flex;
      flex-direction: column;
      gap: 20px;
+     width: 100%;
 }
 
 .header-container{
@@ -60,6 +61,16 @@
     gap: 50px;
 }
 
+@media screen and (max-width:908px) {
+    .lists{
+        gap: 15px;
+        width:100%;
+    }
+    .taglist-section{
+        padding-right: 20%;
+    }
+}
+
 .list-item{
     list-style-type: none;
     font-weight: bold;
@@ -72,7 +83,7 @@
 
 @media screen and (max-width: 576px) {
     .header-section{
-        padding: 7px;
+        padding: 10px;
     }
     .taglist-section{
         display: none;
@@ -91,6 +102,10 @@
     .icons{
         width: 17px;
         height: 17px;
+        
+    }
+    .logos-section{
+        padding-right: 20px;
     }
 }
 
