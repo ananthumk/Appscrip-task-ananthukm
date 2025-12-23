@@ -5,11 +5,12 @@
   flex-direction: column;
   gap: 3px;
   height: 400px;
+  padding: 0 20px;
 }
 
 .image-container {
   position: relative;
-  width: 160px;
+  width: 240px;
   height: 340px;
   overflow: hidden;
 }
@@ -33,7 +34,15 @@
 
 .fav-icon {
   color: #888792;
+  cursor: pointer;
+  transition: filter 0.3s ease;
 }
+
+.fav-active-icon{
+  cursor: pointer;
+   filter: brightness(0) saturate(100%) invert(30%) sepia(100%) saturate(300%) hue-rotate(350deg);
+}
+
 
 @media screen and (max-width: 576px) {
   .product-card{
@@ -41,6 +50,7 @@
     flex: 1;
     height: 350px;
     gap: 5px;
+    padding: 8px;
   }
   .product-image{
     width: 180px !important;

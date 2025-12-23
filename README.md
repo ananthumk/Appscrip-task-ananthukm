@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Product Listing Page (Next.js)
 
-## Getting Started
 
-First, run the development server:
+A simple, responsive product listing page built with Next.js, React, and plain CSS. The page features a header, product dashboard with filters and sorting, product cards, and a footer. It is fully responsive for laptop, tablet, and mobile devices.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Features
+Header with logo, navigation links, icons, and language selector
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Dashboard that fetches products from the Fake Store API, includes a filter toggle and sort dropdown
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Product cards displaying images, titles, and sign-in messages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Footer with newsletter subscription, contact information, company and quick links, social media icons, and payment methods
 
-## Learn More
+Tech Stack
+Next.js 16 (App Router)
 
-To learn more about Next.js, take a look at the following resources:
+React
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Axios
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Plain CSS
 
-## Deploy on Vercel
+Setup
+Clone the repository and install dependencies using npm install
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Configure next.config.js to allow images from fakestoreapi.com
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Run the development server with npm run dev
+
+Responsive Design
+Responsive layout for laptop, tablet, and mobile using plain CSS and media queries
+
+Header, dashboard, and footer adapt to different screen sizes
+
+Notes
+All assets should be placed in the public/assets/ folder
+
+Configure next.config.js to support remote images from fakestoreapi.com
+
+This setup provides a clean, responsive product listing page using simple, plain CSS for all styling needs
