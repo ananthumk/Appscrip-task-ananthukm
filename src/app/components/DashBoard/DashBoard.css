@@ -181,15 +181,9 @@
     }
     .description{
         font-size: 15px;
-        width: 360px;
+        width: 100%; 
         padding: 0;
-       
-    }
-    .section-1-taskbar{
-        gap:10px;
-    }
-    .product-section{
-        grid-template-columns: repeat(2, 1fr);
+        margin: 0; 
     }
     .section-1-taskbar{
         display: none;
@@ -198,11 +192,19 @@
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         align-items: center;
-        padding: auto;
+        padding: 10px 0; 
+        gap: 10px; 
+    }
+    .product-section{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
     }
     .mobile-filter-text{
         font-size: 14px;
         font-weight: 800;
         display: block;
+    }
+    .sort-container {
+        justify-self: end; 
     }
 }

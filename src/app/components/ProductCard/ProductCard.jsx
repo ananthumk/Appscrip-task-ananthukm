@@ -6,19 +6,26 @@ import './ProductCard.css'
 
 const ProductCard = ({ product, productId }) => {
   const [isFavorited, setIsFavorited] = useState(false)
+  const [imageSrc, setImageSrc] = useState(product.image)  
 
   const toggleFavorite = () => {
     setIsFavorited(!isFavorited)
+  }
+
+  const handleImageError = () => {
+    setImageSrc('/path/to/placeholder.jpg')  
   }
 
   return (
     <div key={productId} className='product-card'>
       <div className="image-container">
         <Image 
-          src={product.image} 
+          src={imageSrc} 
           alt={product.title} 
           fill
+          objectFit="contain" 
           className="product-image" 
+          onError={handleImageError}  
         />
       </div>
       <h4 className='product-title'>{product.title}</h4>
